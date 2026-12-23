@@ -98,11 +98,9 @@ To download, open, and run this project on **any compatible computer** (Windows,
 
 ## Download, Open & Run Commands
 
-Replace `<YOUR_GITHUB_USERNAME>` with the GitHub account where you publish the repository:
-
 ```bash
 # 1. Clone the repository (shortest standard Git command)
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/react-practice.git
+git clone https://github.com/theanildev/react-practice.git
 
 # 2. Open the downloaded folder in VS Code Explorer
 code react-practice
