@@ -1,0 +1,38 @@
+export const COURSES = [
+  {
+    id: 'react-101',
+    title: 'React Fundamentals',
+    instructor: 'Maya Patel',
+    level: 'Beginner',
+    duration: '6 weeks',
+    summary: 'Master JSX, props, state, hooks, and component composition from the ground up.',
+    modules: ['JSX & Elements', 'Props & State', 'Hooks Deep Dive', 'Mini Dashboard Project'],
+  },
+  {
+    id: 'router-201',
+    title: 'Client-Side Routing Mastery',
+    instructor: 'Daniel Kim',
+    level: 'Intermediate',
+    duration: '3 weeks',
+    summary: 'Build multi-view SPAs with nested layouts, dynamic params, search params, and route guards.',
+    modules: ['Routes & NavLink', 'Dynamic Segments', 'Nested Outlets', 'Protected Routes'],
+  },
+  {
+    id: 'redux-301',
+    title: 'Modern Redux Toolkit',
+    instructor: 'Sofia Garcia',
+    level: 'Intermediate',
+    duration: '4 weeks',
+    summary: 'Manage complex app state cleanly with slices, memoized selectors, thunks, and middleware.',
+    modules: ['Slices & Immer', 'Async Thunks', 'createSelector', 'Custom Middleware'],
+  },
+  {
+    id: 'perf-401',
+    title: 'React Performance Tuning',
+    instructor: 'Liam Brooks',
+    level: 'Advanced',
+    duration: '3 weeks',
+    summary: 'Profile renders, split context providers, and optimize expensive lists and computations.',
+    modules: ['Profiler Basics', 'Split Context Pattern', 'Memoization Tradeoffs', 'Virtualization'],
+  },
+];
